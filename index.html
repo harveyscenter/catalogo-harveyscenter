@@ -1,9 +1,9 @@
-﻿<<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Catálogo Harveys Center</title>
+  <title>Catálogo Itamarati</title>
 
   <style>
     body {
@@ -15,32 +15,35 @@
     /* ===== HEADER ===== */
     .topo {
       position: relative;
-      padding: 10px 10px 10px;
+      padding: 60px 10px 30px;
       text-align: center;
       background: #f5f5f5;
     }
 
     .logo {
-        position: absolute;
-        top: 1px;
-        left: 80px;
-        width: 300px; /* controla o tamanho aqui */
-        height: auto; /* mantém proporção */
+      position: absolute;
+      top: 50%;
+      left: 30px;
+      transform: translateY(-50%);
+      width: 220px;
+      height: auto;
     }
 
     h1 {
       margin: 10px 0 5px;
+      font-size: 32px;
     }
 
     p {
-      margin: 0 0 10px;
+      margin: 0 0 15px;
       color: #555;
+      font-size: 16px;
     }
 
     /* ===== BOTÃO ===== */
     .btn {
       display: inline-block;
-      padding: 10px 16px;
+      padding: 12px 18px;
       background: #111;
       color: white;
       text-decoration: none;
@@ -56,25 +59,43 @@
     /* ===== PDF ===== */
     .viewer {
       width: 100%;
-      height: calc(100vh - 120px);
+      height: calc(100vh - 140px);
       border: none;
       display: block;
     }
 
-    /* ===== RESPONSIVO ===== */
-    @media (max-width: 600px) {
-      .logo {
-          position: absolute;
-          top: 15px;
-          left: 30px;
-          height: 60px;
+    /* ============================= */
+    /* 📱 RESPONSIVO (CELULAR) */
+    /* ============================= */
+    @media (max-width: 768px) {
+
+      .topo {
+        padding: 20px 10px;
       }
+
+      .logo {
+        position: static;
+        transform: none;
+        width: 160px;
+        margin-bottom: 10px;
+      }
+
       h1 {
-        font-size: 20px;
+        font-size: 22px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+
+      .btn {
+        width: 90%;
+        padding: 14px;
+        font-size: 16px;
       }
 
       .viewer {
-        height: calc(100vh - 110px);
+        height: calc(100vh - 180px);
       }
     }
 
@@ -84,20 +105,16 @@
 <body>
 
   <header class="topo">
-    <!-- LOGO -->
     <img src="logo.png" class="logo" alt="Logo">
 
-    <!-- TÍTULO -->
     <h1>Catálogo de Perfis</h1>
     <p>Confira nosso catálogo provisório de produtos.</p>
 
-    <!-- BOTÃO -->
     <a class="btn" href="Catalogo de Perfis -ITAMARATI - 2026.pdf" target="_blank">
-      Abrir catálogo em nova aba
+      Abrir catálogo
     </a>
   </header>
 
-  <!-- PDF -->
   <iframe 
     class="viewer"
     src="Catalogo de Perfis -ITAMARATI - 2026.pdf">
